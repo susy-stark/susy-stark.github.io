@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Susy Stark</title>
+<meta name="claude:search" content="A one-screen coming soon page for a researcher's personal website. It shows her name and role, says the new site is on the way, lists what it will offer, and gives a contact email. Clean white page with a modern sans-serif and a green accent.">
+<meta name="description" content="Susy Stark, PhD, OTR/L. Research, a free course for occupational therapists, and resources for older adults and families. New website coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16181a);--ink:light-dark(#1f2326,#e8e9ea);--soft:light-dark(#646a6f,#a3a9ad);--rule:light-dark(#e2e4e6,#2e3235);--acc:light-dark(#2f5d50,#8cc3b2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.6 "Figtree",system-ui,sans-serif;display:flex;flex-direction:column}
+main{flex:1;display:flex;align-items:center;padding:56px 24px}
+.box{max-width:720px;margin:0 auto;width:100%}
+.mark{width:44px;height:4px;background:var(--acc);margin-bottom:32px}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0 0 10px}
+.role{color:var(--soft);font-size:1.05rem;margin:0 0 40px}
+.soon{font-size:1.4rem;font-weight:600;margin:0 0 8px;letter-spacing:-.01em}
+.soon + p{margin:0 0 36px;max-width:56ch}
+ul{list-style:none;padding:0;margin:0 0 40px;border-top:1px solid var(--ink)}
+li{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:4px 24px}
+li b{font-weight:600}
+li span{color:var(--soft)}
+@media(max-width:560px){li{grid-template-columns:1fr}}
+.contact a{color:var(--acc);font-weight:600}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+footer{padding:24px;text-align:center;color:var(--soft);font-size:.85rem;border-top:1px solid var(--rule)}
+</style>
+</head>
+<body>
+<main>
+  <div class="box">
+    <div class="mark"></div>
+    <h1>Susy Stark, PhD, OTR/L</h1>
+    <p class="role">Professor of Public Health, Neurology and Social Work, Washington University in St. Louis</p>
+
+    <p class="soon">A new website is on the way.</p>
+    <p>This will be the home for my research on helping older adults and people with disabilities live safely and independently at home, along with free resources for clinicians and families.</p>
+
+    <ul>
+      <li><b>Research findings</b><span>What our studies found, in scientific and plain language</span></li>
+      <li><b>For OTs</b><span>A free course, intervention tools and training</span></li>
+      <li><b>Blog</b><span>The Good Life</span></li>
+      <li><b>Older adults &amp; families</b><span>Fall prevention tools and resources</span></li>
+    </ul>
+
+    <p class="contact">In the meantime, reach me at <a href="mailto:sstark@wustl.edu">sstark@wustl.edu</a></p>
+  </div>
+</main>
+<footer>© 2026 Susy Stark</footer>
+</body>
+</html>
